@@ -9,3 +9,7 @@ msgstr "Moneda"
 msgctxt "field:purchase.request,currency:"
 msgid "Currency"
 msgstr "Moneda"
+
+msgctxt "field:party.party,second_currency:"
+msgid "Second Currency"
+msgstr "Moneda secundària"
